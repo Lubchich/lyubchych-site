@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Адвокат Любчич Василь</title>
+<meta name="description" content="Адвокат Любчич Василь, Луцьк. ДТП і відшкодування шкоди зі страхової та винуватця, розлучення, аліменти, поділ майна, захист у кримінальних та адміністративних справах. Безоплатна онлайн-консультація. 099 519 63 39.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: спокійний, професійний, людяний; адвокат, якому довіряють сімейну біду
+IDEA: фірмовий бланк адвоката з восковою печаткою
+PICTURE: вечірній Луцьк, силует замку Любарта, світло у вікні офісу
+COLOUR and TYPE: біле поле, глибокий винний колір, латунний акцент; Spectral + Manrope
+LAYOUT: шапка з телефоном, першій екран з картинкою, послуги сіткою, кроки, про мене, питання, контакти
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1d1719,#f1eaec);--mute:light-dark(#5d5357,#b8aaaf);
+--wine:light-dark(#6e1f2f,#8a2a3d);--wine2:light-dark(#4f1521,#5a1826);--brass:light-dark(#b8892f,#d6a94a);
+--paper:light-dark(#f7f3f2,#1c1618);--line:light-dark(#e6dcde,#33282b);
+--wine:#000000;--wine2:#000000;--brass:#c9a24a;--paper:#000000;--line:#2f2a20;--bg:#000000;--ink:#f1ead8;--mute:#b9ae96;--gold2:#e3c578}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+h1,h2,h3{color:var(--gold2)}
+.hero h1,.contact h2{color:var(--gold2)!important}
+.card{background:#12100c!important}
+.card.main{background:linear-gradient(160deg,#1d1810,#000000)!important;border:1px solid var(--brass)!important}
+.card h3{color:var(--gold2)}
+.letter{background:#12100c!important;border-color:var(--brass)!important}
+.b2{color:var(--gold2)!important}
+.mapcard{background:#12100c!important;color:var(--ink)!important;border:1px solid var(--line)}
+.mapcard span{color:var(--mute)!important}
+header{background:rgba(0,0,0,.92)!important}
+footer{background:#000000!important;color:#a99f88!important;border-top:1px solid var(--line)}
+.hero,.contact{border-bottom:1px solid var(--line)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}h3{font-size:21px}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.lead{color:var(--mute);max-width:62ch;font-size:17px}
+/* шапка */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.logo b{font-family:Spectral,serif;font-size:19px;font-weight:600}
+.seal{width:38px;height:38px;flex:none}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--wine)}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap;color:var(--wine)}
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.b1{background:var(--brass);color:#22160a}.b2{border-color:currentColor;color:#fff}
+/* перший екран */
+.hero{background:var(--wine);color:#fff;padding:0 max(5vw,16px)}
+.hgrid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch;gap:clamp(20px,4vw,56px)}
+.htext{padding:clamp(40px,7vw,96px) 0;align-self:center}
+.htext .kick{color:#f0d9a8;font-weight:600;margin-bottom:14px}
+.htext h1{color:#fff;margin-bottom:18px}
+.htext p{color:#f3e4e7;font-size:18px;max-width:46ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:15px;color:#f3e4e7}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts i{width:8px;height:8px;border-radius:50%;background:var(--brass);flex:none}
+.pic{position:relative;min-height:420px}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.hgrid .pic{min-height:0!important;align-self:center;aspect-ratio:1184/864;margin:32px 0!important;border:1px solid #c9a24a;border-radius:6px;overflow:hidden}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0) 30%)}
+.pic figcaption{position:absolute;left:24px;bottom:20px;z-index:1;color:#efe3c4;font-size:14px}
+.seal{border-radius:50%;object-fit:cover}
+.tel,nav a:hover,summary::after{color:#c9a24a!important}
+.card{background:var(--bg)}.card.main{border-color:#2a2620}
+.dot{background:#12100c;color:#c9a24a;border:1px solid #c9a24a}
+.htext .kick{color:#d9bb72!important}.htext p,.facts{color:#ddd6c8!important}
+.card.main p,.card.main li{color:#ddd6c8!important}.contact .lead,.crow small{color:#cfc6b5!important}
+.mapcard{padding:0!important;overflow:hidden}.mapcard img{width:100%;height:340px;object-fit:cover;display:block}.mapcard>div{padding:0 22px 22px}
+.letter .logo-big{width:150px;height:auto;border-radius:12px;float:right;margin:0 0 12px 16px}
+@media(max-width:600px){.letter .logo-big{float:none;display:block;margin:0 auto 16px}}
+/* послуги */
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:30px}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.card.main{background:var(--wine);color:#fff;border-color:var(--wine)}
+.card.main p,.card.main li{color:#f3e4e7}
+.card .ic{width:44px;height:44px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.card li{margin:3px 0}
+.tag{align-self:flex-start;font-size:13px;font-weight:700;background:var(--brass);color:#22160a;border-radius:20px;padding:3px 10px}
+/* кроки */
+.paper{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:26px;margin-top:30px}
+.step h3{margin:12px 0 6px}
+.step p{color:var(--mute);font-size:15.5px}
+.dot{width:46px;height:46px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center}
+.dot svg{width:22px;height:22px}
+/* про мене */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:30px 30px 34px;position:relative;box-shadow:0 18px 40px -24px rgba(60,10,20,.35)}
+.letter h3{font-size:24px;margin-bottom:4px}
+.letter .who{color:var(--mute);margin-bottom:18px}
+.letter dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:15.5px}
+.letter dt{color:var(--mute)}.letter dd{margin:0;font-weight:600}
+.letter .stamp{position:absolute;right:18px;bottom:-26px;width:86px;height:86px}
+.prin{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.prin li{padding-left:30px;position:relative}
+.prin li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;border:3px solid var(--brass)}
+/* питання */
+.faq{max-width:860px;margin-top:24px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font-weight:700;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:26px;color:var(--wine);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding-bottom:16px}
+/* контакти */
+.contact{background:var(--wine2);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact h2{color:#fff}.contact .lead{color:#ecd3d8}
+.crow{display:grid;gap:18px;margin-top:22px}
+.crow div{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.crow svg{width:24px;height:24px;color:var(--brass)}
+.crow b{display:block;font-size:19px}
+.crow small{color:#ecd3d8;font-size:14px}
+.mapcard{background:#fff;color:#1d1719;border-radius:16px;padding:26px;display:grid;gap:14px}
+.mapcard svg{width:100%;height:auto;border-radius:10px}
+footer{background:#1b0a0f;color:#c9b4ba;font-size:14px;padding:26px max(5vw,16px)}
+footer .wrap{display:flex;gap:16px 30px;flex-wrap:wrap;justify-content:space-between}
+.fab{position:fixed;right:16px;bottom:16px;z-index:6;display:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+@media(max-width:900px){nav{display:none}.tel{margin-left:auto}}
+@media(max-width:760px){.hgrid,.about,.cgrid{grid-template-columns:1fr}.pic{min-height:280px;margin:0 calc(-1*max(5vw,16px))}.htext{padding-bottom:10px}.fab{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}#win{animation:none!important}}
+@keyframes glow{0%,100%{opacity:.85}50%{opacity:1}}
+.hgrid .logo-hero{aspect-ratio:617/700;border:0!important;max-width:460px;width:100%;justify-self:center}
+.logo-hero::after{display:none}
+@media(max-width:760px){.hgrid .logo-hero{max-width:300px;margin:8px auto 0!important}}
+.dtpgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin-top:28px}
+.dcol{border:1px solid var(--brass);border-radius:14px;padding:26px;background:#12100c}
+.dcol ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}.dcol li{margin:4px 0}.dcol p{color:var(--mute)}
+.paper{border-top:1px solid #2f2a20;border-bottom:1px solid #2f2a20}
+body{background:#000}
+.wa{display:inline-flex;width:34px;height:34px;color:#c9a24a;flex:none}.wa svg{width:100%;height:100%}
+.crow a{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="#top" aria-label="На початок">
+   <img class="seal" src="img/mark.jpg" width="38" height="38" alt="">
+   <b>Адвокат Любчич Василь</b>
+  </a>
+  <nav aria-label="Розділи">
+   <a href="#services">Послуги</a><a href="#dtp">ДТП</a><a href="#how">Як я працюю</a><a href="#about">Про мене</a><a href="#faq">Питання</a><a href="/statti/">Статті</a><a href="#contacts">Контакти</a>
+  </nav>
+  <a class="tel" href="tel:+380995196339">099 519 63 39</a><a class="wa" href="https://wa.me/380995196339" aria-label="Написати у WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.5 2.5 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.7.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg></a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="hgrid">
+  <div class="htext">
+   <div class="kick">Луцьк та Волинська область</div>
+   <h1>Адвокат, який веде вашу справу від першої розмови до рішення суду</h1>
+   <p>Справи після ДТП: відшкодування шкоди зі страхової компанії та з винуватця. Розлучення, аліменти, поділ майна і спори щодо дітей. Захист у кримінальних та адміністративних справах. Конфіденційно, з чесною оцінкою перспектив.</p>
+   <div class="cta">
+    <a class="btn b1" href="tel:+380995196339">Зателефонувати: 099 519 63 39</a>
+    <a class="btn b2" href="https://wa.me/380995196339">Написати у WhatsApp</a>
+   </div>
+   <div class="facts"><span><i></i>Онлайн-консультація безоплатно</span><span><i></i>Офіс у центрі Луцька</span><span><i></i>Справи дистанційно</span><span><i></i>ДТП і страхові виплати</span></div>
+  </div>
+  <figure class="pic logo-hero" style="margin:0">
+   <img src="img/logo.jpg" alt="Логотип: Василь Любчич, адвокат" width="617" height="700">
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>Чим я можу допомогти</h2>
+  <p class="lead">Беру справи в судах Луцька та Волинської області, а також у Волинському апеляційному суді. Першу онлайн-консультацію проводжу безоплатно: розберемо ситуацію і варіанти дій.</p>
+  <div class="svc" id="svcList"></div>
+ </div>
+</section>
+
+<section class="band paper" id="dtp">
+ <div class="wrap">
+  <h2>ДТП: як отримати повне відшкодування</h2>
+  <p class="lead">Справи про ДТП та відшкодування шкоди займають значну частину моєї практики. Я знаю, як страховики оцінюють збитки, де вони найчастіше занижують виплату і як довести реальний розмір шкоди в суді.</p>
+  <div class="dtpgrid">
+   <div class="dcol"><h3>Зі страхової компанії</h3><p>Якщо винуватець мав поліс ОСЦПВ, шкоду в межах ліміту відшкодовує його страховик. Якщо полісу немає або винуватця не встановлено, звертаємося до МТСБУ.</p><ul><li>готую повідомлення та заяву про виплату</li><li>контролюю строки розгляду і відповіді страховика</li><li>оскаржую заниження суми та безпідставні відмови</li><li>стягую виплату через суд, якщо страховик не платить</li></ul></div>
+   <div class="dcol"><h3>З винуватця ДТП</h3><p>Страхова виплата часто менша за реальні витрати на ремонт. Різницю, а також шкоду понад ліміт полісу, закон дозволяє стягнути безпосередньо з винуватця (ст. 1166, 1187, 1194 Цивільного кодексу).</p><ul><li>різниця між виплатою та реальною вартістю ремонту</li><li>франшиза та зношення, які не покрила страхова</li><li>втрата товарної вартості авто</li><li>евакуатор, експертиза, оренда авто, лікування</li><li>моральна шкода</li></ul></div>
+  </div>
+  <p style="margin-top:18px"><a href="/statti/strakhova-zanyzyla-vyplatu-pislia-dtp.html" style="color:#e3c578">Читати статтю: страхова занизила виплату після ДТП →</a></p>
+  <div class="cta"><a class="btn b1" href="tel:+380995196339">Порадитися щодо ДТП: 099 519 63 39</a></div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="wrap">
+  <h2>Як я працюю</h2>
+  <p class="lead">Без зайвих візитів і з розумінням, що відбувається з вашою справою на кожному етапі.</p>
+  <div class="steps" id="stepList"></div>
+ </div>
+</section>
+
+<section class="band paper" id="about">
+ <div class="wrap about">
+  <div class="letter">
+   <h3>Любчич Василь Станіславович</h3>
+   <div class="who">Адвокат, Луцьк</div>
+   <dl>
+    <dt>Свідоцтво</dt><dd>серія ВЛ № 1315, видане Радою адвокатів Волинської області (рішення від 28.05.2021 № 2/65-4)</dd>
+    <dt>Практика</dt><dd>адвокат з 2021 року</dd>
+    <dt>Офіс</dt><dd>вул. Мистецька, 7, оф. 205А, офіс-центр Plato</dd>
+    <dt>Телефон</dt><dd>099 519 63 39</dd>
+    <dt>Регіон</dt><dd>Луцьк, Волинська область, дистанційно по Україні</dd>
+    <dt>Консультація</dt><dd>онлайн, безоплатно</dd>
+   </dl>
+
+  </div>
+  <div>
+   <h2>Про мене</h2>
+   <p class="lead">Я практикуючий адвокат у Луцьку з 2021 року. Основні напрями моєї практики: справи після ДТП і відшкодування шкоди, сімейні спори, захист у кримінальних та адміністративних справах. Особисто готую процесуальні документи, веду переговори зі страховими компаніями та представляю клієнтів у судах Волинської області і Волинському апеляційному суді.</p>
+   <p class="lead">Працюю і з водіями, і з потерпілими, з громадянами та з компаніями. Для мене важливо, щоб клієнт розумів, що відбувається з його справою, і отримував чесну відповідь на питання «чи варто судитися».</p>
+   <ul class="prin">
+    <li><b>Чесна оцінка.</b> Кажу, які реальні перспективи справи, ще до того, як ви щось платите.</li>
+    <li><b>Конфіденційність.</b> Усе, що ви розповідаєте, захищене адвокатською таємницею.</li>
+    <li><b>Особиста участь.</b> Вашу справу веду я, а не помічник чи стажер.</li>
+    <li><b>Увага до доказів.</b> Перевіряю кожен протокол, висновок експерта та розрахунок страховика: саме там найчастіше бувають помилки.</li>
+    <li><b>Зрозуміла вартість.</b> Обговорюємо гонорар і фіксуємо його в договорі до початку роботи.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq">
+ <div class="wrap">
+  <h2>Часті питання</h2>
+  <div class="faq" id="faqList"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contacts">
+ <div class="wrap cgrid">
+  <div>
+   <h2>Розкажіть про свою ситуацію</h2>
+   <p class="lead">Зателефонуйте або напишіть, і домовимося про безоплатну онлайн-консультацію. Можна прийти й до офісу в центрі Луцька.</p>
+   <div class="crow">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><b><a href="tel:+380995196339" style="text-decoration:none">099 519 63 39</a></b><small>телефонуйте в робочий час</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.5 2.5 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 3.9 3.5 1.5.6 2 .7 2.7.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg><span><b><a href="https://wa.me/380995196339" style="text-decoration:none">Написати у WhatsApp</a></b><small>відповім, щойно звільнюся</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><b><a href="https://www.instagram.com/traffic_lawyer_" style="text-decoration:none">@traffic_lawyer_</a></b><small>Instagram</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>вул. Мистецька, 7, оф. 205А</b><small>Луцьк, офіс-центр Plato, 43000</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Пн–Пт з 9:00</b><small>зустріч в офісі за попереднім записом</small></span></div>
+   </div>
+   <div class="cta"><a class="btn b1" href="tel:+380995196339">Зателефонувати</a><a class="btn b2" href="https://wa.me/380995196339">WhatsApp</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&query=%D0%90%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82+%D0%9B%D1%8E%D0%B1%D1%87%D0%B8%D1%87+%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C+%D0%9B%D1%83%D1%86%D1%8C%D0%BA">Маршрут у Google Картах</a></div>
+  </div>
+  <div class="mapcard">
+   <img src="img/plato.jpg" alt="Офіс-центр Plato, вул. Мистецька, 7, Луцьк" width="872" height="1000" loading="lazy">
+   <div><b>Як знайти</b><br><span style="color:#5d5357;font-size:15px">Офіс-центр Plato, офіс 205А. Шукайте вивіску Plato. Маршрут відкриється в Google Картах.</span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Адвокат Любчич Василь Станіславович, Луцьк. Свідоцтво про право на заняття адвокатською діяльністю серія ВЛ № 1315.</span>
+  <span><a href="/statti/">Статті</a> · <a href="https://www.instagram.com/traffic_lawyer_">Instagram @traffic_lawyer_</a> · <a href="https://wa.me/380995196339">WhatsApp</a></span>
+  <span>Інформація на сайті не є юридичною консультацією і не гарантує конкретного результату справи.</span>
+ </div>
+</footer>
+
+<a class="btn b1 fab" href="tel:+380995196339">Зателефонувати</a>
+
+<script>
+{
+const svc=[
+ {t:'ДТП та відшкодування шкоди',main:1,tag:'Основний напрям',d:'Щільно займаюся справами після ДТП. Допомагаю отримати повне відшкодування і від страхової компанії, і від винуватця аварії, якщо страхової виплати не вистачає.',l:['Стягнення страхового відшкодування за полісом ОСЦПВ (автоцивілка) та КАСКО','Спори зі страховиками: заниження, затягування або відмова у виплаті','Звернення до МТСБУ, якщо у винуватця немає полісу або він втік з місця ДТП','Стягнення з винуватця різниці між виплатою страхової та реальним збитком','Втрата товарної вартості авто, евакуатор, експертиза, оренда авто на час ремонту','Відшкодування шкоди здоров’ю та моральної шкоди','Захист водія у справах про ДТП (ст. 124 КУпАП, ст. 286 КК)']},
+ {t:'Сімейні справи',main:1,tag:'Основний напрям',d:'Допомагаю пройти розлучення спокійно, без зайвих конфліктів, і захистити ваші інтереси та інтереси дітей.',l:['Розірвання шлюбу через суд або ДРАЦС','Розлучення дистанційно, у тому числі коли один із подружжя за кордоном','Стягнення аліментів на дитину, у частці від доходу або у твердій сумі','Збільшення чи зменшення аліментів, оскарження заочних рішень про аліменти','Стягнення заборгованості та неустойки за аліментами','Поділ спільного майна подружжя: квартира, будинок, авто, кредити','Визначення місця проживання дитини та порядку спілкування з нею']},
+ {t:'Захист у кримінальних справах',d:'Захищаю підозрюваних і обвинувачених з першого контакту зі слідством до вироку та апеляції.',l:['Термінова участь у затриманні, обшуку, допиті','Оскарження підозри та дій слідчого','Обрання та оскарження запобіжних заходів','Захист у суді першої інстанції','Апеляційні скарги на вироки та ухвали','Справи про ДТП з потерпілими (ст. 286 КК)']},
+ {t:'Адміністративні правопорушення',d:'Захищаю водіїв та інших осіб у справах, де загрожує позбавлення прав, великий штраф або інше стягнення.',l:['Керування в стані сп’яніння (ст. 130 КУпАП): перевірка законності огляду та протоколу','Керування без права або позбавленим права (ст. 126 КУпАП)','Порушення ПДР, що спричинили ДТП (ст. 124 КУпАП)','Порушення антикорупційних вимог (ст. 172-6 КУпАП)','Оскарження постанов поліції та штрафів з камер','Апеляція на постанови суду']},
+ {t:'Цивільні спори',d:'Представляю інтереси громадян і компаній у спорах про гроші, майно та договори.',l:['Стягнення боргів за розписками та договорами','Відшкодування збитків і моральної шкоди','Спори щодо договорів купівлі-продажу, підряду, позики','Підготовка позовів, відзивів, клопотань','Оскарження заочних рішень','Супровід виконавчого провадження']},
+ {t:'Апеляція та складні процедури',d:'Оскаржую рішення, з якими клієнт не згоден, і супроводжую нестандартні справи.',l:['Апеляційні скарги у цивільних, кримінальних і адміністративних справах','Перегляд заочних рішень','Справи щодо екстрадиції','Представництво у Волинському апеляційному суді']}
+];
+const ic=['<path d="M5 17h14M6 17l1.5-5h9L18 17M8 17v2M16 17v2M7 12l1-3h8l1 3"/>','<path d="M7 21v-6a5 5 0 0 1 10 0v6M12 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 21v-4a3 3 0 0 1 3-3M20 21v-4a3 3 0 0 0-3-3"/>','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>','<path d="M5 17h14M6 17l1.5-5h9L18 17M8 17v2M16 17v2M7 12l1-3h8l1 3"/>','<path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/>','<path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/>','<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/>'];
+document.getElementById('svcList').innerHTML=svc.map((s,i)=>`<article class="card${s.main?' main':''}">${s.tag?`<span class="tag">${s.tag}</span>`:''}<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="${s.main?'#c9a24a':'#a5802f'}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const steps=[
+ {t:'Безоплатна консультація',d:'Телефонуєте або пишете, ми говоримо онлайн. Я вислуховую ситуацію і ставлю потрібні питання.',p:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>'},
+ {t:'Чесний план дій',d:'Пояснюю варіанти, строки, ризики та вартість. Ви вирішуєте, чи працюємо далі.',p:'<path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>'},
+ {t:'Договір і документи',d:'Укладаємо договір про надання правничої допомоги. Я готую позов, клопотання чи скаргу.',p:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 14h8M8 18h5"/>'},
+ {t:'Супровід до результату',d:'Представляю вас у суді та органах, повідомляю про кожен крок. Багато справ можна вести без вашої присутності.',p:'<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/>'}
+];
+document.getElementById('stepList').innerHTML=steps.map(s=>`<div class="step"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.p}</svg></div><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
+
+const faq=[
+ ['Чи справді консультація безоплатна?','Так, перша онлайн-консультація безоплатна. Ми обговорюємо вашу ситуацію, я пояснюю можливі кроки та ризики, а далі ви вирішуєте, чи укладати договір.'],
+ ['Страхова виплатила замало. Чи можна отримати більше?','Так. Часто страховики занижують оцінку збитку. Можна оскаржити розрахунок, замовити незалежну експертизу і стягнути доплату через суд. Різницю між страховою виплатою і реальним збитком можна стягнути з винуватця ДТП.'],
+ ['Що робити, якщо у винуватця немає полісу?','У такому разі виплату здійснює МТСБУ, а решту шкоди можна стягнути безпосередньо з винуватця. Важливо вчасно подати повідомлення і заяву, бо строки стислі.'],
+ ['Що можна стягнути після ДТП, крім ремонту?','Втрату товарної вартості авто, витрати на евакуатор, експертизу, зберігання та оренду іншого авто, витрати на лікування, втрачений заробіток і моральну шкоду. Що саме можна вимагати у вашому випадку, визначимо на консультації.'],
+ ['Що робити одразу після ДТП?','Викличте поліцію, сфотографуйте місце, авто та документи учасників, запишіть свідків. Нічого не підписуйте, якщо не згодні. Якомога швидше повідомте страхову і зателефонуйте мені: на перших етапах легше зберегти докази.'],
+ ['Чи можна розлучитися, якщо чоловік або дружина за кордоном?','Так. Справу про розірвання шлюбу можна вести дистанційно, за довіреністю. Особиста присутність у суді, як правило, не обов’язкова.'],
+ ['Скільки триває розлучення через суд?','Залежить від того, чи згодна друга сторона, чи є спір про дітей або майно. Під час консультації я назву реальні строки саме для вашої ситуації.'],
+ ['Як визначається розмір аліментів?','Суд враховує доходи платника, потреби дитини та інші обставини. Мінімальний розмір встановлений законом. Аліменти можна стягнути, а також збільшити чи зменшити, якщо змінилися обставини.'],
+ ['Мене зупинила поліція і склала протокол за ст. 130. Що робити?','Не підписуйте пояснень, яких не розумієте, і збережіть копію протоколу. Зателефонуйте якомога раніше: у таких справах важливі строки і кожна деталь процедури огляду.'],
+ ['Чи можна вести справу, не приходячи в офіс?','Так. Консультацію, підписання договору та більшість документів можна оформити дистанційно. Багато справ я веду без особистої присутності клієнта.'],
+ ['Скільки коштують ваші послуги?','Вартість залежить від складності справи та обсягу роботи. Я називаю її після консультації, і ми фіксуємо гонорар у договорі. У справах про ДТП можливі різні варіанти оплати, обговоримо їх індивідуально.']
+];
+document.getElementById('faqList').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
